@@ -1,4 +1,4 @@
-**Unity**
+#Unity
 _Pro_
 - Higher performance overall.
 - Mature GUI
@@ -13,7 +13,7 @@ _Con_
 - Building for mobile is slow
 - Core is closed-source
 
-**WebVR**
+#WebVR
 _Pro_
 - Completely free 
 - Network communication is built in
@@ -28,7 +28,7 @@ _Con_
 - Limited support for hardware peripherals.
 - Third-party libraries aren't regularly maintained.
 
-**Both**
+#Both
 - free to use for individuals
 - run on desktop and mobile
 - support Vive, Oculus, Cardboard/Daydream, and Gear VR.
